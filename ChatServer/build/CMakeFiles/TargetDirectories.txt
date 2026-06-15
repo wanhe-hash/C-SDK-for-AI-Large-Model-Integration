@@ -1,0 +1,3 @@
+/home/ubuntu/will/ai-model-acess-tech/ai-model-acess-tech/AIModelAcessTech/ChatServer/build/CMakeFiles/AIChatServer.dir
+/home/ubuntu/will/ai-model-acess-tech/ai-model-acess-tech/AIModelAcessTech/ChatServer/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/will/ai-model-acess-tech/ai-model-acess-tech/AIModelAcessTech/ChatServer/build/CMakeFiles/rebuild_cache.dir

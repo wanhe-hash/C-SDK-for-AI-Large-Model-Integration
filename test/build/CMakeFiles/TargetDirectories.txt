@@ -1,0 +1,3 @@
+/home/ubuntu/will/ai-model-acess-tech/ai-model-acess-tech/AIModelAcessTech/test/build/CMakeFiles/testLLM.dir
+/home/ubuntu/will/ai-model-acess-tech/ai-model-acess-tech/AIModelAcessTech/test/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/will/ai-model-acess-tech/ai-model-acess-tech/AIModelAcessTech/test/build/CMakeFiles/rebuild_cache.dir
